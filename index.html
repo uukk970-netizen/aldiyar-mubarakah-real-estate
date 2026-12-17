@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="الديار المباركة للوساطة العقارية - عقارات سكنية وتجارية واستثمارية موثوقة." />
+    <title>الديار المباركة | للوساطة العقارية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <nav class="nav container" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#top" aria-label="الديار المباركة - الرئيسية">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M7 21.5 24 8l17 13.5v19H29V29h-10v11.5H7z"/><path d="M14 18.2V9h5v5.2"/></svg>
+          </span>
+          <span><strong>الديار المباركة</strong><small>للوساطة العقارية</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="#top">الرئيسية</a>
+          <a href="#properties">العقارات</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#about">من نحن</a>
+          <a href="#contact">تواصل معنا</a>
+        </div>
+        <a class="nav-cta" href="#contact">اطلب عقارك</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <span class="eyebrow">شريكك الموثوق في العقار</span>
+            <h1>نجد لك المكان<br /><em>الذي تستحقه</em></h1>
+            <p>فرص عقارية مختارة بعناية، وخدمة احترافية تساعدك على اتخاذ قرار واثق من البحث حتى الاستلام.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#properties">استعرض العقارات <span>←</span></a>
+              <a class="button button-ghost" href="#contact">تواصل معنا</a>
+            </div>
+          </div>
+          <div class="search-card" aria-label="البحث عن عقار">
+            <div class="search-tabs" role="tablist">
+              <button class="tab active" type="button" data-mode="شراء" role="tab">شراء</button>
+              <button class="tab" type="button" data-mode="استئجار" role="tab">استئجار</button>
+              <button class="tab" type="button" data-mode="استثمار" role="tab">استثمار</button>
+            </div>
+            <form class="property-search" id="property-search">
+              <label>
+                <span>نوع العقار</span>
+                <select id="type-filter">
+                  <option value="الكل">جميع العقارات</option>
+                  <option value="شقة">شقق</option>
+                  <option value="فيلا">فلل</option>
+                  <option value="أرض">أراضي</option>
+                  <option value="تجاري">عقارات تجارية</option>
+                </select>
+              </label>
+              <label>
+                <span>المدينة</span>
+                <select id="city-filter">
+                  <option value="الكل">جميع المدن</option>
+                  <option value="الرياض">الرياض</option>
+                  <option value="جدة">جدة</option>
+                  <option value="الخبر">الخبر</option>
+                </select>
+              </label>
+              <button type="submit" class="search-button" aria-label="بحث">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="properties section" id="properties">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow dark">عروض مختارة</span>
+              <h2>عقارات تستحق الاهتمام</h2>
+            </div>
+            <a class="text-link" href="#contact">عرض جميع العقارات <span>←</span></a>
+          </div>
+          <div class="property-grid" id="property-grid">
+            <article class="property-card" data-type="فيلا" data-city="الرياض">
+              <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="فيلا حديثة في الرياض" />
+                <span class="badge">مميزة</span>
+                <button type="button" class="favorite" aria-label="إضافة للمفضلة">♡</button>
+              </div>
+              <div class="property-body">
+                <span class="property-location">الرياض، حي الملقا</span>
+                <h3>فيلا معاصرة بتصميم فاخر</h3>
+                <div class="property-meta"><span>5 غرف</span><span>4 حمامات</span><span>620 م²</span></div>
+                <strong class="price">اتصل للتفاصيل</strong>
+              </div>
+            </article>
+            <article class="property-card" data-type="شقة" data-city="جدة">
+              <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="شقة فاخرة في جدة" />
+                <span class="badge">جديد</span>
+                <button type="button" class="favorite" aria-label="إضافة للمفضلة">♡</button>
+              </div>
+              <div class="property-body">
+                <span class="property-location">جدة، حي الشاطئ</span>
+                <h3>شقة مطلة بإطلالة ساحرة</h3>
+                <div class="property-meta"><span>3 غرف</span><span>3 حمامات</span><span>210 م²</span></div>
+                <strong class="price">اتصل للتفاصيل</strong>
+              </div>
+            </article>
+            <article class="property-card" data-type="تجاري" data-city="الخبر">
+              <div class="property-image">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="مكتب تجاري في الخبر" />
+                <span class="badge">فرصة استثمارية</span>
+                <button type="button" class="favorite" aria-label="إضافة للمفضلة">♡</button>
+              </div>
+              <div class="property-body">
+                <span class="property-location">الخبر، حي الراكة</span>
+                <h3>مكتب تجاري بموقع حيوي</h3>
+                <div class="property-meta"><span>مؤثث</span><span>مواقف</span><span>180 م²</span></div>
+                <strong class="price">اتصل للتفاصيل</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow dark">كيف نساعدك</span>
+            <h2>خدمات عقارية متكاملة</h2>
+          </div>
+          <div class="service-grid">
+            <article>
+              <span class="service-number">01</span>
+              <div class="service-icon">⌂</div>
+              <h3>شراء العقار</h3>
+              <p>نساعدك في العثور على العقار المناسب لاحتياجاتك وميزانيتك.</p>
+              <a href="#contact">اكتشف المزيد <span>←</span></a>
+            </article>
+            <article>
+              <span class="service-number">02</span>
+              <div class="service-icon">◇</div>
+              <h3>بيع العقار</h3>
+              <p>تسويق احترافي وتقييم دقيق للوصول إلى أفضل مشترٍ وبأفضل قيمة.</p>
+              <a href="#contact">اكتشف المزيد <span>←</span></a>
+            </article>
+            <article>
+              <span class="service-number">03</span>
+              <div class="service-icon">▥</div>
+              <h3>الاستشارات الاستثمارية</h3>
+              <p>دراسات وفرص استثمارية مبنية على أهدافك والموقع وإمكانات العائد.</p>
+              <a href="#contact">اكتشف المزيد <span>←</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-image" role="img" aria-label="عقار سكني فاخر"></div>
+        <div class="about-content">
+          <span class="eyebrow dark">من نحن</span>
+          <h2>الديار المباركة<br />نحو عقارات أفضل</h2>
+          <p>نقدم خدمة الوساطة العقارية بمعايير مهنية واضحة، ونضع ثقة العميل وشفافية المعاملة في مقدمة أولوياتنا.</p>
+          <div class="about-features">
+            <div><strong>01</strong><span><b>شفافية كاملة</b><small>معلومات دقيقة وصورة واضحة لكل فرصة</small></span></div>
+            <div><strong>02</strong><span><b>خدمة شخصية</b><small>متابعة واهتمام يواكبان احتياجك</small></span></div>
+          </div>
+          <a class="button button-dark" href="#contact">اعرف أكثر عنا</a>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <span class="eyebrow">تواصل معنا</span>
+            <h2>هل تبحث عن عقار معين؟</h2>
+            <p>شاركنا متطلباتك وسيتم التواصل معك لمناقشة الخيارات المناسبة.</p>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <label><span>الاسم</span><input name="name" type="text" placeholder="اسمك الكريم" required /></label>
+            <label><span>رقم الجوال</span><input name="phone" type="tel" placeholder="05xxxxxxxx" required /></label>
+            <label class="wide"><span>الرسالة</span><textarea name="message" rows="3" placeholder="ما نوع العقار الذي تبحث عنه؟"></textarea></label>
+            <button class="button button-primary wide" type="submit">إرسال الطلب</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <a class="brand light" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M7 21.5 24 8l17 13.5v19H29V29h-10v11.5H7z"/><path d="M14 18.2V9h5v5.2"/></svg>
+          </span>
+          <span><strong>الديار المباركة</strong><small>للوساطة العقارية</small></span>
+        </a>
+        <p>نساعدك في اتخاذ قرار عقاري واثق ومناسب.</p>
+        <a class="domain" href="https://aldiyarmubarakah.com/" target="_blank" rel="noreferrer">aldiyarmubarakah.com</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
